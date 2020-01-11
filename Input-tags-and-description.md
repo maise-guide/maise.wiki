@@ -62,3 +62,45 @@ maise -flag
 | vol|    compute volume per atom for crystal or nano structures    |
 
 
+## Input tags by type
+---
+[Main job type selector](#main-job-type-selector)\
+[Structure-enviroment](#structure-enviroment)\
+[Main EVOS](#main-evos)\
+[EVOS operations](#evos-operations)\
+[EVOS crossover/mutation](#evos-crossover/mutation)\
+[Molecular dynamics](#molecular-dynamics)\
+[Species related](#species-related)\
+[I/O](#i/o)\
+[General model](#general-model)\
+[Neural Network model](#neural-network-model)\
+[Neural Network training](#neural-network-training)\
+[Parsing](#parsing)\
+[Cell relaxation](#cell-relaxation)
+
+### Main job type selector
+[JOBT](#jobt)
+### Structure enviroment
+[NMAX](#nmax) [MMAX](#mmax)
+### Main EVOS         
+[CODE](#code) [DENE](#dene) [KMSH](#kmsh) [LBOX](#lbox) [NDIM](#ndim) [NITR](#nitr) [NNJB](#nnjb) [NPOP](#npop) [RAND](#rand) [RUNT](#runt) [SEED](#seed) [SITR](#sitr) [TINI](#tini)  
+### EVOS operations      
+[BLOB](#blob) [CHOP](#chop) [INVS](#invs) [MATE](#mate) [MUTE](#mute) [PACK](#pack) [PLNT](#plnt) [REFL](#refl) [RUBE](#rube) [SWAP](#swap) [TETR](#tetr)   
+### EVOS crossover/mutation 
+[ACRS](#acrs) [ADST](#adst) [ELPS](#elps) [LCRS](#lcrs) [LDST](#ldst) [MCRS](#mcrs) [SCRS](#scrs) [SDST](#sdst)   
+### Molecular dynamics             
+[COPL](#copl) [DELT](#delt) [MOVI](#movi) [NSTP](#nstp) [THRM](#thrm) [TMAX](#tmax) [TMIN](#tmin) [TSTP](#tstp)     
+### Species related 
+[ASPC](#aspc) [NSPC](#nspc) [TSPC](#tspc) 
+### I/O 
+[COUT](#cout) [DATA](#data) [DEPO](#depo) [EVAL](#eval) [OTPT](#otpt) [WDIR](#wdir)
+### Neural Network model
+[MODT](#modt) [NCMP](#ncmp) [NNGT](#nngt) [NNNN](#nnnn) [NNNU](#nnnu) [NSYM](#nsym) 
+### Neural Network training    
+[FMRK](#fmrk) [LREG](#lreg) [NTRN](#ntrn) [NTST](#ntst) [TEFS](#tefs) [NPAR](#npar)
+## Parsing
+[EMAX](#emax) [FMAX](#fmax) [FMIN](#fmin) [VMAX](#vmax) [VMIN](#vmin) [MMAX](#mmax) 
+### Cell Relaxation
+[ETOL](#etol) [MINT](#mint) [MITR](#mitr) [PGPA](#pgpa) [RLXT](#rlxt) [STOP](#stop) [TIME](#time)
+
+
