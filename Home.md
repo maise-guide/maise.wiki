@@ -3,11 +3,11 @@ Module for Ab Initio Structure Evolution (MAISE) features
 <br /> * evolutionary optimization
 <br /> * structure analysis
 <br />
-<br /> 1. [General info](#general-info)
-<br /> 2. [Download and Installation](#download)
-<br /> 3. [Input](#input)
-<br /> 4. [Examples](#examples)
-<br /> 5. [Setup input tag description](#setup-input-tag-description)
+<br /> 1. [General info](https://github.com/maise-guide/maise/wiki#general-info)
+<br /> 2. [Download and Installation](https://github.com/maise-guide/maise/wiki/Download-and-Installation)
+<br /> 3. [Input](https://github.com/maise-guide/maise/wiki/Input-tags-and-description)
+<br /> 4. [Examples](https://github.com/maise-guide/maise/wiki/Examples)
+<br /> 5. [Setup input tag description](https://github.com/maise-guide/maise/wiki/Setup-tags-and-description)
 
 MAISE has been developed by
 
