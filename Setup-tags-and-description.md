@@ -2,14 +2,12 @@
 ---
 | TAG | DESCRIPTION |
 |:--|:---------|
-| <a name="jobt"></a>JOBT | structure analysis   (00) use analysis tools specified by flags, evolutionary search  (10) run  (11) soft exit  (12) hard exit (13) analysis, cell simulation      (20) relaxation (21) molecular dynamics, data parsing (30) prepare inputs for NN training , NN training          (40) full training (41) stratified training|
+| <a name="jobt"></a>JOBT | structure analysis (00) use analysis tools specified by flags, evolutionary search (10) run (11) soft exit (12) hard exit (13) analysis, cell simulation (20) relaxation (21) molecular dynamics (22) phonon calculations, data parsing (30) prepare inputs for NN training , NN training (40) full training (41) stratified training|
 | <a name="code"></a>CODE | Type of the code in use. (0) MAISE-INT (1) VASP-EXT (2) MAISE-EXT|
-| <a name="modt"></a>MODT | Type of the interatomic potential in use:  (1)  NN  (3)  Sutton-Chen  (4) Gupta|
 | <a name="npar"></a>NPAR | Number of cores for parallel NN training or cell simulation|
 | <a name="mint"></a>MINT | The optimizer algorithm for the neural network training and the cell optimization. (gsl minimizer type (0) BFGS2 (1) CG-FR (2) CG-PR (3) steepest descent |
 | <a name="mitr"></a>MITR | Maximum number of the optimization steps; if the desired accuracy is not reached for NN training or cell optimization steps|
 | <a name="rlxt"></a>RLXT | Cell optimization type (2) force only (3) full cell (7) volume (ISIF in VASP)|
-| <a name="stop"></a>STOP | Number of cell optimization steps with atomic distances shorter than those set in table file's atom part.|
 | <a name="etol"></a>ETOL | Error tolerance for training or cell optimization convergence|
 | <a name="tefs"></a>TEFS | Training target value (0) E (1) EF (2) ES (3) EFS (4) TOY|
 | <a name="fmrk"></a>FMRK | Fraction of atoms that will be parsed to use for EF or EFS trainings|
@@ -47,9 +45,11 @@
 | <a name="tstp"></a>TSTP | Temperature step in MD runs (K) in running form TMIN to TMAX|
 | <a name="delt"></a>DELT | Time step in the MD runs|
 | <a name="nstp"></a>NSTP | Number of steps per temperature in MD runs|
-| <a name="copl"></a>COPL | Coupling constant in Nose-Hoover thermostat for MD runs. Suggested: 25.0|
+| <a name="cplt"></a>CPLT | Coupling constant in Nose-Hoover thermostat for MD runs. Suggested: 25.0|
+| <a name="cplp"></a>CPLP | Coupling constant in Brendsen barostat for MD runs. Suggested: 100.0|
+| <a name="icmp"></a>ICMP | Isothermal compressibility in Brendsen barostat for MD runs (in 1/GPa)|
 | <a name="movi"></a>MOVI | Number of steps after which a snapshot of structure will be saved during the MD run|
-| <a name="thrm"></a>THRM | Thermostat type for the MD runs (0) Dynamic (1) Nose-Hoover
+| <a name="mdtp"></a>MDTP | MD run type (10) NVE (20) NVT: Nose-Hoover (30) NPT: Nose-Hoover and Brendsen (40) Isobaric (11,21,31,41) runs with velocisities read in from POSCAR file|
 | <a name="depo"></a>DEPO | Path to the DFT datasets to be parsed|
 | <a name="data"></a>DATA | Location of the parsed data to parse or read for training (will be overwritten during parsing)|
 | <a name="otpt"></a>OTPT | Directory for storing model parameters in the training process|
