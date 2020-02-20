@@ -26,7 +26,7 @@ The code has been extensively tested on Linux platforms. We will appreciate user
 
 1 For full functionality, MAISE requires the [GSL library](https://www.gnu.org/software/gsl/) and the [Spglib package](https://atztogo.github.io/spglib) (Version 1.11.2.1, February 2019).
 
-2 The MAISE installation will automatically configures the dependencies by checking if these libraries are already present. If not, they will be downloaded to the local directory ./ext-dep and will be installed in ./lib directory. The downloaded and installed libraries can be deleted after the successful compilation of MAISE.
+2 The MAISE installation automatically configures the dependencies by checking if these libraries are already present. If not, they will be downloaded to the local directory ./ext-dep and will be installed in the local ./lib directory. The downloaded and installed libraries can be deleted after the successful compilation of MAISE.
 
 3 If the GSL or SPGLIB library installation is not completed automatically please install them manually and copy (i) libgsl.a, libgslcblas.a and libsymspg.a into the ./lib subdirectory; (ii) the spglib.h header into ./lib/include subdirectory; and (iii) all gsl headers into the ./lib/include/gsl subdirectory.
 
