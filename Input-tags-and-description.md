@@ -1,6 +1,6 @@
 ## Input
 
-Main input files that define a simulation are 'setup' with job settings, 'model' with NN parameters, 'basis' with the symmetry functions converting a structure into the NN input, and 'table' with typical chemical element sizes. The atomic structure is read from the 'POSCAR' file that follows the VASP format. 
+Main input files that define a simulation are 'setup' with job settings, 'model' with NN parameters, and 'basis' with the symmetry functions converting a structure into the NN input. The atomic structure is read from the 'POSCAR' file that follows the VASP format.
 
 <table>
   <tr>
@@ -14,10 +14,7 @@ Main input files that define a simulation are 'setup' with job settings, 'model'
   </tr>
   <tr>
     <td
-    align="center"><a href="https://github.com/maise-guide/maise/blob/master/bin/setup">setup</td> <td align="center">+</td> <td align="center">+</td> <td align="center">+</td> <td align="center">+</td> <td align="center">+</td> <td align="center">+</td> <td align="center"> </td> 
-  </tr>
-  <tr>
-    <td align="center"><a href="https://github.com/maise-guide/maise/blob/master/bin/table">table</td> <td align="center">+</td> <td align="center"> </td> <td align="center"> </td> <td align="center">+</td> <td align="center"> </td> <td align="center"> </td> <td align="center"> </td>
+    align="center"><a href="https://github.com/maise-guide/maise/blob/master/bin/setup">setup</td> <td align="center">+</td> <td align="center">+</td> <td align="center">+</td> <td align="center">+</td> <td align="center">+</td> <td align="center">+</td> <td align="center"> </td>
   </tr>
   <tr>
     <td align="center"><a href="https://github.com/maise-guide/maise/blob/master/bin/model">model</td> <td align="center"> </td> <td align="center"> </td> <td align="center"> </td> <td align="center">+*</td> <td align="center">+#</td> <td align="center">+#</td> <td align="center"> </td>
@@ -41,7 +38,7 @@ Main input files that define a simulation are 'setup' with job settings, 'model'
   </tr>
 </table>
 
---- 
+---
 The structure examination and manipulation functions are run by calling maise with a flag:
 
 ```
@@ -50,6 +47,7 @@ maise -flag
 
 |Flag| Flag Description|
 |:---:|:-|
+| man|    output the list of available flags                              |
 | rdf|    compute and plot the RDF for POSCAR                             |
 | cxc|    compute dot product for POSCAR0 and POSCAR1 using RDF           |
 | cmp|    compare RDF, space group, and volume of POSCAR0 and POSCAR1     |
@@ -59,8 +57,7 @@ maise -flag
 | dim|    find    whether POSCAR is periodic (3) or non-periodic (0)      |
 | box|    reset   the box size for nanoparticles                          |
 | sup|    make    a supercell specified by na x nb x nc                   |
-| vol|    compute volume per atom for crystal or nano structures    |
-
+| vol|    compute volume per atom for crystal or nano structures          |
 
 ## Input tags by type
 ---
@@ -82,25 +79,23 @@ maise -flag
 [JOBT](#jobt)
 ### Structure enviroment
 [NMAX](#nmax) [MMAX](#mmax)
-### Main EVOS         
-[CODE](#code) [DENE](#dene) [KMSH](#kmsh) [LBOX](#lbox) [NDIM](#ndim) [NITR](#nitr) [NNJB](#nnjb) [NPOP](#npop) [RAND](#rand) [RUNT](#runt) [SEED](#seed) [SITR](#sitr) [TINI](#tini)  
-### EVOS operations      
-[BLOB](#blob) [CHOP](#chop) [INVS](#invs) [MATE](#mate) [MUTE](#mute) [PACK](#pack) [PLNT](#plnt) [REFL](#refl) [RUBE](#rube) [SWAP](#swap) [TETR](#tetr)   
-### EVOS crossover/mutation 
-[ACRS](#acrs) [ADST](#adst) [ELPS](#elps) [LCRS](#lcrs) [LDST](#ldst) [MCRS](#mcrs) [SCRS](#scrs) [SDST](#sdst)   
-### Molecular dynamics             
-[COPL](#copl) [DELT](#delt) [MOVI](#movi) [NSTP](#nstp) [THRM](#thrm) [TMAX](#tmax) [TMIN](#tmin) [TSTP](#tstp)     
-### Species related 
-[ASPC](#aspc) [NSPC](#nspc) [TSPC](#tspc) 
-### I/O 
+### Main EVOS
+[CODE](#code) [DENE](#dene) [KMSH](#kmsh) [LBOX](#lbox) [NDIM](#ndim) [NITR](#nitr) [NNJB](#nnjb) [NPOP](#npop) [RAND](#rand) [RUNT](#runt) [SEED](#seed) [SITR](#sitr) [TINI](#tini)
+### EVOS operations
+[BLOB](#blob) [CHOP](#chop) [INVS](#invs) [MATE](#mate) [MUTE](#mute) [PACK](#pack) [PLNT](#plnt) [REFL](#refl) [RUBE](#rube) [SWAP](#swap) [TETR](#tetr)
+### EVOS crossover/mutation
+[ACRS](#acrs) [ADST](#adst) [ELPS](#elps) [LCRS](#lcrs) [LDST](#ldst) [MCRS](#mcrs) [SCRS](#scrs) [SDST](#sdst)
+### Molecular dynamics
+[CPLT](#cplt) [CPLP](#cplp) [ICMP](#icmp) [DELT](#delt) [MOVI](#movi) [NSTP](#nstp) [MDTP](#mdtp) [TMAX](#tmax) [TMIN](#tmin) [TSTP](#tstp)
+### Species related
+[ASPC](#aspc) [NSPC](#nspc) [TSPC](#tspc)
+### I/O
 [COUT](#cout) [DATA](#data) [DEPO](#depo) [EVAL](#eval) [OTPT](#otpt) [WDIR](#wdir)
 ### Neural Network model
-[MODT](#modt) [NCMP](#ncmp) [NNGT](#nngt) [NNNN](#nnnn) [NNNU](#nnnu) [NSYM](#nsym) 
-### Neural Network training    
+[NCMP](#ncmp) [NNGT](#nngt) [NNNN](#nnnn) [NNNU](#nnnu) [NSYM](#nsym)
+### Neural Network training
 [FMRK](#fmrk) [LREG](#lreg) [NTRN](#ntrn) [NTST](#ntst) [TEFS](#tefs) [NPAR](#npar)
 ## Parsing
-[EMAX](#emax) [FMAX](#fmax) [FMIN](#fmin) [VMAX](#vmax) [VMIN](#vmin) [MMAX](#mmax) 
+[EMAX](#emax) [FMAX](#fmax) [FMIN](#fmin) [VMAX](#vmax) [VMIN](#vmin) [MMAX](#mmax)
 ### Cell Relaxation
-[ETOL](#etol) [MINT](#mint) [MITR](#mitr) [PGPA](#pgpa) [RLXT](#rlxt) [STOP](#stop) [TIME](#time)
-
-
+[ETOL](#etol) [MINT](#mint) [MITR](#mitr) [PGPA](#pgpa) [RLXT](#rlxt) [TIME](#time)
